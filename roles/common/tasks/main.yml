@@ -1,0 +1,6 @@
+---
+- name: update system packages
+  package:
+    name : "*"
+    state: latest
+

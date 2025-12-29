@@ -1,0 +1,10 @@
+---
+- name: Install common packages
+  package:
+    name:
+      - vim
+      - curl
+      - wget
+      - net-tools
+    state: present
+

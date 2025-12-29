@@ -1,0 +1,14 @@
+---
+- name: Create admin user
+  user: 
+    name: devadmin
+    groups: sudo
+    shell: /bin/bash
+    state: present
+
+- name: Add sudo privileges
+  copy: 
+    dest: /etc/sudoers.d/devadmin
+    content: "devadmin ALL=(ALL) NOPASSWD:ALL"
+    mode: "0440"
+

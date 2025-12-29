@@ -1,0 +1,10 @@
+- hosts: linux_servers
+  become: yes
+  become_method: sudo
+  gather_facts: true
+  roles:
+    - common
+    - users
+    - packages
+    - ssh_hardening
+    - firewall
